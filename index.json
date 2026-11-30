@@ -1,5 +1,23 @@
 [
   {
+    "name": "Aniyomi: Pawchive",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.pawchive",
+    "apk": "aniyomi-en.pawchive-v14.1-release.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Pawchive",
+        "lang": "en",
+        "id": "7977371596951466039",
+        "baseUrl": "https://pawchive.pw",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Rule34Gen",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34gen",
     "apk": "aniyomi-en.rule34gen-v14.4.apk",
