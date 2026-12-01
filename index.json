@@ -1,74 +1,74 @@
 [
-  {
-    "name": "Aniyomi: Pawchive",
-    "pkg": "eu.kanade.tachiyomi.animeextension.en.pawchive",
-    "apk": "aniyomi-en.pawchive-v14.2-release.apk",
-    "lang": "en",
-    "code": 2,
-    "version": "14.2",
-    "nsfw": 1,
-    "sources": [
-      {
-        "name": "Pawchive",
+    {
+        "name": "Aniyomi: Pawchive",
+        "pkg": "eu.kanade.tachiyomi.animeextension.en.pawchive",
+        "apk": "aniyomi-en.pawchive-v17.4-release.apk",
         "lang": "en",
-        "id": "7977371596951466039",
-        "baseUrl": "https://pawchive.pw",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Aniyomi: Rule34Gen",
-    "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34gen",
-    "apk": "aniyomi-en.rule34gen-v14.4.apk",
-    "lang": "en",
-    "code": 4,
-    "version": "14.4",
-    "nsfw": 1,
-    "sources": [
-      {
-        "name": "Rule34Gen",
+        "code": 4,
+        "version": "17.4",
+        "nsfw": 1,
+        "sources": [
+            {
+                "name": "Pawchive",
+                "lang": "en",
+                "id": "7977371596951466039",
+                "baseUrl": "https://pawchive.pw",
+                "versionId": 1
+            }
+        ]
+    },
+    {
+        "name": "Aniyomi: Rule34Gen",
+        "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34gen",
+        "apk": "aniyomi-en.rule34gen-v14.5-release.apk",
         "lang": "en",
-        "id": "8130601242406511761",
-        "baseUrl": "https://rule34gen.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Aniyomi: Rule34Video",
-    "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34video",
-    "apk": "aniyomi-en.rule34video-v14.16.apk",
-    "lang": "en",
-    "code": 16,
-    "version": "14.16",
-    "nsfw": 1,
-    "sources": [
-      {
-        "name": "Rule34Video",
+        "code": 5,
+        "version": "14.5",
+        "nsfw": 1,
+        "sources": [
+            {
+                "name": "Rule34Gen",
+                "lang": "en",
+                "id": "8130601242406511761",
+                "baseUrl": "https://rule34gen.com",
+                "versionId": 1
+            }
+        ]
+    },
+    {
+        "name": "Aniyomi: Rule34Video",
+        "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34video",
+        "apk": "aniyomi-en.rule34video-v14.17-release.apk",
         "lang": "en",
-        "id": "9212790518101043860",
-        "baseUrl": "https://rule34video.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Aniyomi: Rule34.xxx",
-    "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34xxx",
-    "apk": "aniyomi-en.rule34xxx-v14.7.apk",
-    "lang": "en",
-    "code": 7,
-    "version": "14.7",
-    "nsfw": 1,
-    "sources": [
-      {
-        "name": "Rule34.xxx",
+        "code": 17,
+        "version": "14.17",
+        "nsfw": 1,
+        "sources": [
+            {
+                "name": "Rule34Video",
+                "lang": "en",
+                "id": "9212790518101043860",
+                "baseUrl": "https://rule34video.com",
+                "versionId": 1
+            }
+        ]
+    },
+    {
+        "name": "Aniyomi: Rule34.xxx",
+        "pkg": "eu.kanade.tachiyomi.animeextension.en.rule34xxx",
+        "apk": "aniyomi-en.rule34xxx-v14.8-release.apk",
         "lang": "en",
-        "id": "6517551266759445679",
-        "baseUrl": "https://rule34.xxx",
-        "versionId": 1
-      }
-    ]
-  }
+        "code": 8,
+        "version": "14.8",
+        "nsfw": 1,
+        "sources": [
+            {
+                "name": "Rule34.xxx",
+                "lang": "en",
+                "id": "6517551266759445679",
+                "baseUrl": "https://rule34.xxx",
+                "versionId": 1
+            }
+        ]
+    }
 ]
