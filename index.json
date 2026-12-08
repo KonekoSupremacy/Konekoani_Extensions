@@ -2,10 +2,10 @@
     {
         "name": "Aniyomi: Pawchive",
         "pkg": "eu.kanade.tachiyomi.animeextension.en.pawchive",
-        "apk": "aniyomi-en.pawchive-v17.8-release.apk",
+        "apk": "aniyomi-en.pawchive-v17.9-release.apk",
         "lang": "en",
-        "code": 8,
-        "version": "17.8",
+        "code": 9,
+        "version": "17.9",
         "nsfw": 1,
         "sources": [
             {
